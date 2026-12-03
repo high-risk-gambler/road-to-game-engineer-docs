@@ -78,3 +78,16 @@ private:
   int location[2];
 };
 ```
+
+위에 `monster_a(10, 10)` 이  부분 실행 안됨 그냥 생성자 안에서 객체가 생성됐다가 할당이 안되서 다시 사라짐 그냥 객체 2개 생긴는거 만약에 저렇게 실행하고 싶다면은
+
+```cpp
+class monster_a : public monster, character {
+public :
+    monster_a(): monster_a(10,10)
+```
+
+위와 같이 초기화 목록 방식으로 생성자를 작성해야, 생성자 안의 생성자가 main 의 런타임에 삽입됨
+
+
+
