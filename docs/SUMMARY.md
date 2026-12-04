@@ -24,6 +24,7 @@
 * [게임 수학](game-math/README.md)
 * [unity basic](undefined-2/unity-basic/README.md)
   * [unity  chinemacine](undefined-2/unity-basic/unity-chinemacine.md)
+  * [🧱 Unity Collider & Rigidbody 기초](undefined-2/unity-basic/collider-rigidbody.md)
 
 ## 게임 제작
 
