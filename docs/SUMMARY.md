@@ -22,6 +22,8 @@
 * [컴퓨터과학 기초](computer-science/README.md)
 * [알고리즘 풀이](algorithms/README.md)
 * [게임 수학](game-math/README.md)
+* [unity basic](undefined-2/unity-basic/README.md)
+  * [unity  chinemacine](undefined-2/unity-basic/unity-chinemacine.md)
 
 ## 게임 제작
 
