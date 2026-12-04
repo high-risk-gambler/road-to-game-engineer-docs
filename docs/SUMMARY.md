@@ -29,6 +29,7 @@
 
 * [Unreal Engine 5](unreal-engine/README.md)
 * [트러블슈팅 기록](troubleshooting/README.md)
+* [털어! — 게임 기획서 v0.3](undefined-3/teoreo-game-design.md)
 
 ## 결과물
 
